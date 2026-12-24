@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "laundryroom",
+	"version": "${version}",
+	"name": "Laundry Room Mod",
+	"description": "Adds a Washer Machine that converts XP into special detergent and uses water to clean and repair your armor!",
+	"authors": [
+		"shufunk-dev"
+	],
+	"contact": {
+		"homepage": "https://github.com/shufunk-dev/laundry-room-mod",
+		"sources": "https://github.com/shufunk-dev/laundry-room-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/laundryroom/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.laundryroom.LaundryRoomMod"
+		],
+		"client": [
+			"com.laundryroom.client.LaundryRoomModClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

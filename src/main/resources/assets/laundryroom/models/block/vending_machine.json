@@ -1,0 +1,12 @@
+{
+	"parent": "minecraft:block/cube",
+	"textures": {
+		"particle": "laundryroom:block/vending_machine_front",
+		"north": "laundryroom:block/vending_machine_front",
+		"south": "laundryroom:block/vending_machine_side",
+		"east": "laundryroom:block/vending_machine_side",
+		"west": "laundryroom:block/vending_machine_side",
+		"up": "laundryroom:block/vending_machine_top",
+		"down": "laundryroom:block/vending_machine_bottom"
+	}
+}

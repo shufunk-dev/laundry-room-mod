@@ -1,0 +1,59 @@
+{
+	"parent": "minecraft:block/block",
+	"textures": {
+		"particle": "laundryroom:block/washer_machine_front_running",
+		"front": "laundryroom:block/washer_machine_front_running",
+		"side": "laundryroom:block/washer_machine_side",
+		"top": "laundryroom:block/washer_machine_top",
+		"bottom": "laundryroom:block/washer_machine_bottom"
+	},
+	"elements": [
+		{
+			"from": [0, 0, 0],
+			"to": [16, 16, 16],
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#front", "cullface": "north"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#side", "cullface": "south"},
+				"east":  {"uv": [0, 0, 16, 16], "texture": "#side", "cullface": "east"},
+				"west":  {"uv": [0, 0, 16, 16], "texture": "#side", "cullface": "west"},
+				"up":    {"uv": [0, 0, 16, 16], "texture": "#top", "cullface": "up"},
+				"down":  {"uv": [0, 0, 16, 16], "texture": "#bottom", "cullface": "down"}
+			}
+		},
+		{
+			"from": [1, 0.1, 1],
+			"to": [15, 2.2, 15],
+			"faces": {
+				"up": {"uv": [1, 1, 15, 15], "texture": "#bottom"}
+			}
+		},
+		{
+			"from": [1, 11, 1],
+			"to": [15, 14, 15],
+			"faces": {
+				"down": {"uv": [1, 1, 15, 15], "texture": "#bottom"}
+			}
+		},
+		{
+			"from": [1, 2, 1],
+			"to": [3.5, 12, 15],
+			"faces": {
+				"east": {"uv": [1, 2, 15, 12], "texture": "#bottom"}
+			}
+		},
+		{
+			"from": [12.5, 2, 1],
+			"to": [15, 12, 15],
+			"faces": {
+				"west": {"uv": [1, 2, 15, 12], "texture": "#bottom"}
+			}
+		},
+		{
+			"from": [2, 2, 7],
+			"to": [14, 12, 15],
+			"faces": {
+				"north": {"uv": [2, 2, 14, 12], "texture": "#bottom"}
+			}
+		}
+	]
+}

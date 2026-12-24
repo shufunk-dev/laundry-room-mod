@@ -1,0 +1,19 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"III",
+		"GEI",
+		"IDI"
+	],
+	"key": {
+		"I": "minecraft:iron_ingot",
+		"G": "minecraft:glass_pane",
+		"E": "minecraft:emerald",
+		"D": "minecraft:dispenser"
+	},
+	"result": {
+		"id": "laundryroom:vending_machine",
+		"count": 1
+	}
+}

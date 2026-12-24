@@ -1,0 +1,18 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"B B",
+		"BCB",
+		"I I"
+	],
+	"key": {
+		"B": "minecraft:iron_bars",
+		"C": "minecraft:chest",
+		"I": "minecraft:iron_ingot"
+	},
+	"result": {
+		"id": "laundryroom:laundry_cart",
+		"count": 1
+	}
+}

@@ -1,0 +1,8 @@
+{
+	"replace": false,
+	"values": [
+		"laundryroom:washer_machine",
+		"laundryroom:vending_machine",
+		"laundryroom:laundry_cart"
+	]
+}
