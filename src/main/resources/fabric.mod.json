@@ -2,7 +2,7 @@
 	"schemaVersion": 1,
 	"id": "laundryroom",
 	"version": "${version}",
-	"name": "Laundry Room Mod",
+	"name": "Laundry Room",
 	"description": "Adds a Washer Machine that converts XP into special detergent and uses water to clean and repair your armor!",
 	"authors": [
 		"shufunk-dev"

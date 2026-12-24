@@ -1,4 +1,4 @@
-# Laundry Room Mod
+# Laundry Room
 
 A **Minecraft Java 26.3** Fabric mod (`0.20.1`) that turns armor repair into a laundromat experience!
 
