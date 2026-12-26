@@ -26,3 +26,7 @@ Requires **JDK 25**:
 ./gradlew build
 ```
 The compiled mod JAR is output to `build/libs/laundryroom-1.1.0.jar`.
+
+## License
+- **Code & Non-Audio Assets**: [MIT License](LICENSE) — free to use, study, and modify.
+- **Smart Speaker Music, Ads & Station IDs** (`assets/laundryroom/sounds/smart_speaker/`): **All Rights Reserved** — © 2026 `shufunk-dev`. May not be altered, extracted, or redistributed without permission.

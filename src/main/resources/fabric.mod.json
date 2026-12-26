@@ -11,7 +11,7 @@
 		"homepage": "https://github.com/shufunk-dev/laundry-room-mod",
 		"sources": "https://github.com/shufunk-dev/laundry-room-mod"
 	},
-	"license": "MIT",
+	"license": "MIT (Code) / All Rights Reserved (Smart Speaker Audio)",
 	"icon": "assets/laundryroom/icon.png",
 	"environment": "*",
 	"entrypoints": {
