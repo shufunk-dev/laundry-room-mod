@@ -3,6 +3,12 @@
 	"values": [
 		"laundryroom:washer_machine",
 		"laundryroom:vending_machine",
-		"laundryroom:laundry_cart"
+		"laundryroom:laundry_cart",
+		"laundryroom:folding_chair",
+		"laundryroom:small_folding_table",
+		"laundryroom:large_folding_table",
+		"laundryroom:radio",
+		"laundryroom:smart_speaker",
+		"laundryroom:retro_tv"
 	]
 }

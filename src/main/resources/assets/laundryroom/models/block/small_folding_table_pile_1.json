@@ -1,0 +1,74 @@
+﻿{
+    "parent":  "minecraft:block/block",
+    "elements":  [
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "texture":  "#p"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "#p"
+                                                },
+                                       "south":  {
+                                                     "texture":  "#p"
+                                                 },
+                                       "up":  {
+                                                  "texture":  "#p"
+                                              },
+                                       "east":  {
+                                                    "texture":  "#p"
+                                                },
+                                       "down":  {
+                                                    "texture":  "#p"
+                                                }
+                                   },
+                         "from":  [
+                                      1,
+                                      0,
+                                      4
+                                  ],
+                         "to":  [
+                                    15,
+                                    1.8,
+                                    12
+                                ]
+                     },
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "texture":  "#m"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "#m"
+                                                },
+                                       "south":  {
+                                                     "texture":  "#m"
+                                                 },
+                                       "up":  {
+                                                  "texture":  "#m"
+                                              },
+                                       "east":  {
+                                                    "texture":  "#m"
+                                                },
+                                       "down":  {
+                                                    "texture":  "#m"
+                                                }
+                                   },
+                         "from":  [
+                                      6,
+                                      0.3,
+                                      2.8
+                                  ],
+                         "to":  [
+                                    10,
+                                    1.2,
+                                    4
+                                ]
+                     }
+                 ],
+    "textures":  {
+                     "p":  "laundryroom:block/folding_pad",
+                     "m":  "laundryroom:block/folding_metal",
+                     "particle":  "laundryroom:block/folding_pad"
+                 }
+}

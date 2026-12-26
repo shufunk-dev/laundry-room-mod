@@ -1,0 +1,7 @@
+{
+  "parent": "laundryroom:block/radio",
+  "textures": {
+    "particle": "laundryroom:block/radio_front_on",
+    "front": "laundryroom:block/radio_front_on"
+  }
+}

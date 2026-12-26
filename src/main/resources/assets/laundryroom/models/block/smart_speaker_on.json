@@ -1,0 +1,6 @@
+{
+  "parent": "laundryroom:block/smart_speaker",
+  "textures": {
+    "top": "laundryroom:block/smart_speaker_top_on"
+  }
+}

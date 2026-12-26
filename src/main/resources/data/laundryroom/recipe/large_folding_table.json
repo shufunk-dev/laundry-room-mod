@@ -1,0 +1,14 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"SS"
+	],
+	"key": {
+		"S": "laundryroom:small_folding_table"
+	},
+	"result": {
+		"id": "laundryroom:large_folding_table",
+		"count": 1
+	}
+}

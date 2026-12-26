@@ -1,0 +1,388 @@
+﻿{
+    "variants":  {
+                     "facing=north,open=false,count=1,part=right":  {
+                                                                        "model":  "laundryroom:block/large_folding_table_pile_1",
+                                                                        "y":  0
+                                                                    },
+                     "facing=west,open=true,count=2,part=right":  {
+                                                                      "model":  "laundryroom:block/large_folding_table_right",
+                                                                      "y":  270
+                                                                  },
+                     "facing=south,open=false,count=1,part=right":  {
+                                                                        "model":  "laundryroom:block/large_folding_table_pile_1",
+                                                                        "y":  180
+                                                                    },
+                     "facing=east,open=true,count=1,part=single":  {
+                                                                       "model":  "laundryroom:block/large_folding_table_left",
+                                                                       "y":  90
+                                                                   },
+                     "facing=south,open=true,count=2,part=left":  {
+                                                                      "model":  "laundryroom:block/large_folding_table_left",
+                                                                      "y":  180
+                                                                  },
+                     "facing=east,open=true,count=2,part=right":  {
+                                                                      "model":  "laundryroom:block/large_folding_table_right",
+                                                                      "y":  90
+                                                                  },
+                     "facing=south,open=true,count=4,part=left":  {
+                                                                      "model":  "laundryroom:block/large_folding_table_left",
+                                                                      "y":  180
+                                                                  },
+                     "facing=south,open=false,count=3,part=right":  {
+                                                                        "model":  "laundryroom:block/large_folding_table_pile_3",
+                                                                        "y":  180
+                                                                    },
+                     "facing=south,open=true,count=1,part=left":  {
+                                                                      "model":  "laundryroom:block/large_folding_table_left",
+                                                                      "y":  180
+                                                                  },
+                     "facing=south,open=false,count=3,part=left":  {
+                                                                       "model":  "laundryroom:block/large_folding_table_pile_3",
+                                                                       "y":  180
+                                                                   },
+                     "facing=west,open=true,count=4,part=right":  {
+                                                                      "model":  "laundryroom:block/large_folding_table_right",
+                                                                      "y":  270
+                                                                  },
+                     "facing=east,open=true,count=1,part=left":  {
+                                                                     "model":  "laundryroom:block/large_folding_table_left",
+                                                                     "y":  90
+                                                                 },
+                     "facing=north,open=true,count=1,part=right":  {
+                                                                       "model":  "laundryroom:block/large_folding_table_right",
+                                                                       "y":  0
+                                                                   },
+                     "facing=east,open=true,count=4,part=left":  {
+                                                                     "model":  "laundryroom:block/large_folding_table_left",
+                                                                     "y":  90
+                                                                 },
+                     "facing=west,open=true,count=1,part=single":  {
+                                                                       "model":  "laundryroom:block/large_folding_table_left",
+                                                                       "y":  270
+                                                                   },
+                     "facing=north,open=true,count=3,part=single":  {
+                                                                        "model":  "laundryroom:block/large_folding_table_left",
+                                                                        "y":  0
+                                                                    },
+                     "facing=west,open=false,count=3,part=single":  {
+                                                                        "model":  "laundryroom:block/large_folding_table_pile_3",
+                                                                        "y":  270
+                                                                    },
+                     "facing=west,open=false,count=2,part=single":  {
+                                                                        "model":  "laundryroom:block/large_folding_table_pile_2",
+                                                                        "y":  270
+                                                                    },
+                     "facing=north,open=true,count=4,part=single":  {
+                                                                        "model":  "laundryroom:block/large_folding_table_left",
+                                                                        "y":  0
+                                                                    },
+                     "facing=east,open=false,count=1,part=single":  {
+                                                                        "model":  "laundryroom:block/large_folding_table_pile_1",
+                                                                        "y":  90
+                                                                    },
+                     "facing=west,open=true,count=1,part=left":  {
+                                                                     "model":  "laundryroom:block/large_folding_table_left",
+                                                                     "y":  270
+                                                                 },
+                     "facing=east,open=true,count=2,part=single":  {
+                                                                       "model":  "laundryroom:block/large_folding_table_left",
+                                                                       "y":  90
+                                                                   },
+                     "facing=east,open=false,count=3,part=right":  {
+                                                                       "model":  "laundryroom:block/large_folding_table_pile_3",
+                                                                       "y":  90
+                                                                   },
+                     "facing=east,open=false,count=2,part=left":  {
+                                                                      "model":  "laundryroom:block/large_folding_table_pile_2",
+                                                                      "y":  90
+                                                                  },
+                     "facing=north,open=true,count=2,part=single":  {
+                                                                        "model":  "laundryroom:block/large_folding_table_left",
+                                                                        "y":  0
+                                                                    },
+                     "facing=north,open=true,count=3,part=left":  {
+                                                                      "model":  "laundryroom:block/large_folding_table_left",
+                                                                      "y":  0
+                                                                  },
+                     "facing=north,open=true,count=2,part=right":  {
+                                                                       "model":  "laundryroom:block/large_folding_table_right",
+                                                                       "y":  0
+                                                                   },
+                     "facing=north,open=false,count=2,part=single":  {
+                                                                         "model":  "laundryroom:block/large_folding_table_pile_2",
+                                                                         "y":  0
+                                                                     },
+                     "facing=west,open=false,count=1,part=right":  {
+                                                                       "model":  "laundryroom:block/large_folding_table_pile_1",
+                                                                       "y":  270
+                                                                   },
+                     "facing=west,open=true,count=3,part=left":  {
+                                                                     "model":  "laundryroom:block/large_folding_table_left",
+                                                                     "y":  270
+                                                                 },
+                     "facing=north,open=false,count=4,part=right":  {
+                                                                        "model":  "laundryroom:block/large_folding_table_pile_4",
+                                                                        "y":  0
+                                                                    },
+                     "facing=south,open=true,count=2,part=right":  {
+                                                                       "model":  "laundryroom:block/large_folding_table_right",
+                                                                       "y":  180
+                                                                   },
+                     "facing=east,open=false,count=4,part=left":  {
+                                                                      "model":  "laundryroom:block/large_folding_table_pile_4",
+                                                                      "y":  90
+                                                                  },
+                     "facing=west,open=false,count=2,part=left":  {
+                                                                      "model":  "laundryroom:block/large_folding_table_pile_2",
+                                                                      "y":  270
+                                                                  },
+                     "facing=east,open=false,count=2,part=single":  {
+                                                                        "model":  "laundryroom:block/large_folding_table_pile_2",
+                                                                        "y":  90
+                                                                    },
+                     "facing=west,open=true,count=3,part=right":  {
+                                                                      "model":  "laundryroom:block/large_folding_table_right",
+                                                                      "y":  270
+                                                                  },
+                     "facing=east,open=false,count=4,part=single":  {
+                                                                        "model":  "laundryroom:block/large_folding_table_pile_4",
+                                                                        "y":  90
+                                                                    },
+                     "facing=north,open=false,count=4,part=single":  {
+                                                                         "model":  "laundryroom:block/large_folding_table_pile_4",
+                                                                         "y":  0
+                                                                     },
+                     "facing=north,open=true,count=1,part=left":  {
+                                                                      "model":  "laundryroom:block/large_folding_table_left",
+                                                                      "y":  0
+                                                                  },
+                     "facing=east,open=true,count=4,part=single":  {
+                                                                       "model":  "laundryroom:block/large_folding_table_left",
+                                                                       "y":  90
+                                                                   },
+                     "facing=south,open=true,count=4,part=single":  {
+                                                                        "model":  "laundryroom:block/large_folding_table_left",
+                                                                        "y":  180
+                                                                    },
+                     "facing=west,open=true,count=1,part=right":  {
+                                                                      "model":  "laundryroom:block/large_folding_table_right",
+                                                                      "y":  270
+                                                                  },
+                     "facing=south,open=true,count=2,part=single":  {
+                                                                        "model":  "laundryroom:block/large_folding_table_left",
+                                                                        "y":  180
+                                                                    },
+                     "facing=west,open=false,count=2,part=right":  {
+                                                                       "model":  "laundryroom:block/large_folding_table_pile_2",
+                                                                       "y":  270
+                                                                   },
+                     "facing=west,open=false,count=4,part=left":  {
+                                                                      "model":  "laundryroom:block/large_folding_table_pile_4",
+                                                                      "y":  270
+                                                                  },
+                     "facing=west,open=false,count=1,part=left":  {
+                                                                      "model":  "laundryroom:block/large_folding_table_pile_1",
+                                                                      "y":  270
+                                                                  },
+                     "facing=south,open=false,count=1,part=single":  {
+                                                                         "model":  "laundryroom:block/large_folding_table_pile_1",
+                                                                         "y":  180
+                                                                     },
+                     "facing=south,open=false,count=4,part=left":  {
+                                                                       "model":  "laundryroom:block/large_folding_table_pile_4",
+                                                                       "y":  180
+                                                                   },
+                     "facing=north,open=true,count=4,part=right":  {
+                                                                       "model":  "laundryroom:block/large_folding_table_right",
+                                                                       "y":  0
+                                                                   },
+                     "facing=south,open=false,count=2,part=left":  {
+                                                                       "model":  "laundryroom:block/large_folding_table_pile_2",
+                                                                       "y":  180
+                                                                   },
+                     "facing=east,open=false,count=4,part=right":  {
+                                                                       "model":  "laundryroom:block/large_folding_table_pile_4",
+                                                                       "y":  90
+                                                                   },
+                     "facing=east,open=true,count=4,part=right":  {
+                                                                      "model":  "laundryroom:block/large_folding_table_right",
+                                                                      "y":  90
+                                                                  },
+                     "facing=south,open=false,count=4,part=single":  {
+                                                                         "model":  "laundryroom:block/large_folding_table_pile_4",
+                                                                         "y":  180
+                                                                     },
+                     "facing=west,open=false,count=1,part=single":  {
+                                                                        "model":  "laundryroom:block/large_folding_table_pile_1",
+                                                                        "y":  270
+                                                                    },
+                     "facing=north,open=false,count=1,part=single":  {
+                                                                         "model":  "laundryroom:block/large_folding_table_pile_1",
+                                                                         "y":  0
+                                                                     },
+                     "facing=east,open=true,count=1,part=right":  {
+                                                                      "model":  "laundryroom:block/large_folding_table_right",
+                                                                      "y":  90
+                                                                  },
+                     "facing=north,open=false,count=3,part=right":  {
+                                                                        "model":  "laundryroom:block/large_folding_table_pile_3",
+                                                                        "y":  0
+                                                                    },
+                     "facing=north,open=false,count=2,part=left":  {
+                                                                       "model":  "laundryroom:block/large_folding_table_pile_2",
+                                                                       "y":  0
+                                                                   },
+                     "facing=east,open=true,count=3,part=right":  {
+                                                                      "model":  "laundryroom:block/large_folding_table_right",
+                                                                      "y":  90
+                                                                  },
+                     "facing=west,open=true,count=4,part=left":  {
+                                                                     "model":  "laundryroom:block/large_folding_table_left",
+                                                                     "y":  270
+                                                                 },
+                     "facing=east,open=false,count=1,part=left":  {
+                                                                      "model":  "laundryroom:block/large_folding_table_pile_1",
+                                                                      "y":  90
+                                                                  },
+                     "facing=south,open=true,count=4,part=right":  {
+                                                                       "model":  "laundryroom:block/large_folding_table_right",
+                                                                       "y":  180
+                                                                   },
+                     "facing=north,open=false,count=1,part=left":  {
+                                                                       "model":  "laundryroom:block/large_folding_table_pile_1",
+                                                                       "y":  0
+                                                                   },
+                     "facing=south,open=false,count=4,part=right":  {
+                                                                        "model":  "laundryroom:block/large_folding_table_pile_4",
+                                                                        "y":  180
+                                                                    },
+                     "facing=south,open=true,count=3,part=left":  {
+                                                                      "model":  "laundryroom:block/large_folding_table_left",
+                                                                      "y":  180
+                                                                  },
+                     "facing=east,open=false,count=3,part=left":  {
+                                                                      "model":  "laundryroom:block/large_folding_table_pile_3",
+                                                                      "y":  90
+                                                                  },
+                     "facing=south,open=true,count=3,part=single":  {
+                                                                        "model":  "laundryroom:block/large_folding_table_left",
+                                                                        "y":  180
+                                                                    },
+                     "facing=south,open=false,count=1,part=left":  {
+                                                                       "model":  "laundryroom:block/large_folding_table_pile_1",
+                                                                       "y":  180
+                                                                   },
+                     "facing=west,open=true,count=3,part=single":  {
+                                                                       "model":  "laundryroom:block/large_folding_table_left",
+                                                                       "y":  270
+                                                                   },
+                     "facing=north,open=false,count=3,part=single":  {
+                                                                         "model":  "laundryroom:block/large_folding_table_pile_3",
+                                                                         "y":  0
+                                                                     },
+                     "facing=north,open=true,count=4,part=left":  {
+                                                                      "model":  "laundryroom:block/large_folding_table_left",
+                                                                      "y":  0
+                                                                  },
+                     "facing=north,open=true,count=2,part=left":  {
+                                                                      "model":  "laundryroom:block/large_folding_table_left",
+                                                                      "y":  0
+                                                                  },
+                     "facing=north,open=false,count=4,part=left":  {
+                                                                       "model":  "laundryroom:block/large_folding_table_pile_4",
+                                                                       "y":  0
+                                                                   },
+                     "facing=west,open=true,count=2,part=left":  {
+                                                                     "model":  "laundryroom:block/large_folding_table_left",
+                                                                     "y":  270
+                                                                 },
+                     "facing=east,open=true,count=3,part=single":  {
+                                                                       "model":  "laundryroom:block/large_folding_table_left",
+                                                                       "y":  90
+                                                                   },
+                     "facing=south,open=true,count=3,part=right":  {
+                                                                       "model":  "laundryroom:block/large_folding_table_right",
+                                                                       "y":  180
+                                                                   },
+                     "facing=south,open=false,count=3,part=single":  {
+                                                                         "model":  "laundryroom:block/large_folding_table_pile_3",
+                                                                         "y":  180
+                                                                     },
+                     "facing=north,open=true,count=1,part=single":  {
+                                                                        "model":  "laundryroom:block/large_folding_table_left",
+                                                                        "y":  0
+                                                                    },
+                     "facing=south,open=true,count=1,part=right":  {
+                                                                       "model":  "laundryroom:block/large_folding_table_right",
+                                                                       "y":  180
+                                                                   },
+                     "facing=east,open=true,count=3,part=left":  {
+                                                                     "model":  "laundryroom:block/large_folding_table_left",
+                                                                     "y":  90
+                                                                 },
+                     "facing=west,open=false,count=4,part=right":  {
+                                                                       "model":  "laundryroom:block/large_folding_table_pile_4",
+                                                                       "y":  270
+                                                                   },
+                     "facing=south,open=true,count=1,part=single":  {
+                                                                        "model":  "laundryroom:block/large_folding_table_left",
+                                                                        "y":  180
+                                                                    },
+                     "facing=west,open=false,count=3,part=right":  {
+                                                                       "model":  "laundryroom:block/large_folding_table_pile_3",
+                                                                       "y":  270
+                                                                   },
+                     "facing=east,open=false,count=1,part=right":  {
+                                                                       "model":  "laundryroom:block/large_folding_table_pile_1",
+                                                                       "y":  90
+                                                                   },
+                     "facing=west,open=true,count=2,part=single":  {
+                                                                       "model":  "laundryroom:block/large_folding_table_left",
+                                                                       "y":  270
+                                                                   },
+                     "facing=south,open=false,count=2,part=single":  {
+                                                                         "model":  "laundryroom:block/large_folding_table_pile_2",
+                                                                         "y":  180
+                                                                     },
+                     "facing=east,open=false,count=2,part=right":  {
+                                                                       "model":  "laundryroom:block/large_folding_table_pile_2",
+                                                                       "y":  90
+                                                                   },
+                     "facing=north,open=true,count=3,part=right":  {
+                                                                       "model":  "laundryroom:block/large_folding_table_right",
+                                                                       "y":  0
+                                                                   },
+                     "facing=west,open=true,count=4,part=single":  {
+                                                                       "model":  "laundryroom:block/large_folding_table_left",
+                                                                       "y":  270
+                                                                   },
+                     "facing=east,open=false,count=3,part=single":  {
+                                                                        "model":  "laundryroom:block/large_folding_table_pile_3",
+                                                                        "y":  90
+                                                                    },
+                     "facing=north,open=false,count=3,part=left":  {
+                                                                       "model":  "laundryroom:block/large_folding_table_pile_3",
+                                                                       "y":  0
+                                                                   },
+                     "facing=west,open=false,count=3,part=left":  {
+                                                                      "model":  "laundryroom:block/large_folding_table_pile_3",
+                                                                      "y":  270
+                                                                  },
+                     "facing=north,open=false,count=2,part=right":  {
+                                                                        "model":  "laundryroom:block/large_folding_table_pile_2",
+                                                                        "y":  0
+                                                                    },
+                     "facing=south,open=false,count=2,part=right":  {
+                                                                        "model":  "laundryroom:block/large_folding_table_pile_2",
+                                                                        "y":  180
+                                                                    },
+                     "facing=west,open=false,count=4,part=single":  {
+                                                                        "model":  "laundryroom:block/large_folding_table_pile_4",
+                                                                        "y":  270
+                                                                    },
+                     "facing=east,open=true,count=2,part=left":  {
+                                                                     "model":  "laundryroom:block/large_folding_table_left",
+                                                                     "y":  90
+                                                                 }
+                 }
+}

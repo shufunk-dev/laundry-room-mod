@@ -1,0 +1,657 @@
+{
+  "radio.station_id_wmcm": {
+    "sounds": [
+      {
+        "name": "laundryroom:radio/station_id_wmcm",
+        "stream": true
+      }
+    ]
+  },
+  "radio.song_90s_country": {
+    "sounds": [
+      {
+        "name": "laundryroom:radio/song_90s_country",
+        "stream": true
+      }
+    ]
+  },
+  "radio.song_90s_alt": {
+    "sounds": [
+      {
+        "name": "laundryroom:radio/song_90s_alt",
+        "stream": true
+      }
+    ]
+  },
+  "radio.song_90s_rap": {
+    "sounds": [
+      {
+        "name": "laundryroom:radio/song_90s_rap",
+        "stream": true
+      }
+    ]
+  },
+  "radio.song_80s_pop": {
+    "sounds": [
+      {
+        "name": "laundryroom:radio/song_80s_pop",
+        "stream": true
+      }
+    ]
+  },
+  "radio.song_80s_rock": {
+    "sounds": [
+      {
+        "name": "laundryroom:radio/song_80s_rock",
+        "stream": true
+      }
+    ]
+  },
+  "radio.song_70s_disco": {
+    "sounds": [
+      {
+        "name": "laundryroom:radio/song_70s_disco",
+        "stream": true
+      }
+    ]
+  },
+  "radio.song_60s_rock": {
+    "sounds": [
+      {
+        "name": "laundryroom:radio/song_60s_rock",
+        "stream": true
+      }
+    ]
+  },
+  "radio.song_50s_rock": {
+    "sounds": [
+      {
+        "name": "laundryroom:radio/song_50s_rock",
+        "stream": true
+      }
+    ]
+  },
+  "radio.song_40s_love": {
+    "sounds": [
+      {
+        "name": "laundryroom:radio/song_40s_love",
+        "stream": true
+      }
+    ]
+  },
+  "radio.song_20s_jazz": {
+    "sounds": [
+      {
+        "name": "laundryroom:radio/song_20s_jazz",
+        "stream": true
+      }
+    ]
+  },
+  "radio.song_sea_shanty": { "sounds": [{ "name": "laundryroom:radio/song_sea_shanty", "stream": true }] },
+  "radio.song_polka": { "sounds": [{ "name": "laundryroom:radio/song_polka", "stream": true }] },
+  "radio.song_reggae": { "sounds": [{ "name": "laundryroom:radio/song_reggae", "stream": true }] },
+  "radio.song_2000s_emo": { "sounds": [{ "name": "laundryroom:radio/song_2000s_emo", "stream": true }] },
+  "radio.song_2000s_poppunk": { "sounds": [{ "name": "laundryroom:radio/song_2000s_poppunk", "stream": true }] },
+  "radio.song_2010s_dubstep": { "sounds": [{ "name": "laundryroom:radio/song_2010s_dubstep", "stream": true }] },
+  "radio.song_bluegrass": { "sounds": [{ "name": "laundryroom:radio/song_bluegrass", "stream": true }] },
+  "radio.song_bossa_nova": { "sounds": [{ "name": "laundryroom:radio/song_bossa_nova", "stream": true }] },
+  "radio.song_opera": { "sounds": [{ "name": "laundryroom:radio/song_opera", "stream": true }] },
+  "radio.song_eurodance": { "sounds": [{ "name": "laundryroom:radio/song_eurodance", "stream": true }] },
+  "radio.song_hair_metal": { "sounds": [{ "name": "laundryroom:radio/song_hair_metal", "stream": true }] },
+  "radio.song_lofi": { "sounds": [{ "name": "laundryroom:radio/song_lofi", "stream": true }] },
+  "radio.song_mariachi": { "sounds": [{ "name": "laundryroom:radio/song_mariachi", "stream": true }] },
+  "radio.song_synth_funk": { "sounds": [{ "name": "laundryroom:radio/song_synth_funk", "stream": true }] },
+  "radio.song_80s_synthwave": { "sounds": [{ "name": "laundryroom:radio/song_80s_synthwave", "stream": true }] },
+  "radio.commercial_tv": { "sounds": [{ "name": "laundryroom:radio/commercial_tv", "stream": true }] },
+  "radio.commercial_radio": { "sounds": [{ "name": "laundryroom:radio/commercial_radio", "stream": true }] },
+  "radio.commercial_folding": { "sounds": [{ "name": "laundryroom:radio/commercial_folding", "stream": true }] },
+  "radio.commercial_lost_pants": { "sounds": [{ "name": "laundryroom:radio/commercial_lost_pants", "stream": true }] },
+  "radio.commercial_weather": { "sounds": [{ "name": "laundryroom:radio/commercial_weather", "stream": true }] },
+  "radio.commercial_coupon": { "sounds": [{ "name": "laundryroom:radio/commercial_coupon", "stream": true }] },
+  "radio.commercial_health": { "sounds": [{ "name": "laundryroom:radio/commercial_health", "stream": true }] },
+  "radio.commercial_late_night": { "sounds": [{ "name": "laundryroom:radio/commercial_late_night", "stream": true }] },
+  "radio.commercial_detergent": {
+    "sounds": [
+      {
+        "name": "laundryroom:radio/commercial_detergent",
+        "stream": true
+      }
+    ]
+  },
+  "radio.commercial_vending": {
+    "sounds": [
+      {
+        "name": "laundryroom:radio/commercial_vending",
+        "stream": true
+      }
+    ]
+  },
+  "radio.commercial_cart": {
+    "sounds": [
+      {
+        "name": "laundryroom:radio/commercial_cart",
+        "stream": true
+      }
+    ]
+  },
+  "radio.commercial_washer": {
+    "sounds": [
+      {
+        "name": "laundryroom:radio/commercial_washer",
+        "stream": true
+      }
+    ]
+  },
+  "radio.commercial_chairs": {
+    "sounds": [
+      {
+        "name": "laundryroom:radio/commercial_chairs",
+        "stream": true
+      }
+    ]
+  },
+  "radio.commercial_tables": {
+    "sounds": [
+      {
+        "name": "laundryroom:radio/commercial_tables",
+        "stream": true
+      }
+    ]
+  },
+  "radio.commercial_socks": {
+    "sounds": [
+      {
+        "name": "laundryroom:radio/commercial_socks",
+        "stream": true
+      }
+    ]
+  },
+  "radio.commercial_creeper": {
+    "sounds": [
+      {
+        "name": "laundryroom:radio/commercial_creeper",
+        "stream": true
+      }
+    ]
+  },
+  "radio.commercial_anvil": {
+    "sounds": [
+      {
+        "name": "laundryroom:radio/commercial_anvil",
+        "stream": true
+      }
+    ]
+  },
+  "radio.commercial_warranty": {
+    "sounds": [
+      {
+        "name": "laundryroom:radio/commercial_warranty",
+        "stream": true
+      }
+    ]
+  },
+  "radio.commercial_midnight": {
+    "sounds": [
+      {
+        "name": "laundryroom:radio/commercial_midnight",
+        "stream": true
+      }
+    ]
+  },
+  "radio.commercial_sponsor": {
+    "sounds": [
+      {
+        "name": "laundryroom:radio/commercial_sponsor",
+        "stream": true
+      }
+    ]
+  },
+  "smart.1920s_jazz_washday_you_rascal_1": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/1920s_jazz_washday_you_rascal_1",
+        "stream": true
+      }
+    ]
+  },
+  "smart.1920s_jazz_washday_you_rascal_2": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/1920s_jazz_washday_you_rascal_2",
+        "stream": true
+      }
+    ]
+  },
+  "smart.1940s_swing_the_washers_secret_1": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/1940s_swing_the_washers_secret_1",
+        "stream": true
+      }
+    ]
+  },
+  "smart.1940s_swing_the_washers_secret_2": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/1940s_swing_the_washers_secret_2",
+        "stream": true
+      }
+    ]
+  },
+  "smart.1950s_rock_laundry_whirl_1": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/1950s_rock_laundry_whirl_1",
+        "stream": true
+      }
+    ]
+  },
+  "smart.1950s_rock_laundry_whirl_2": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/1950s_rock_laundry_whirl_2",
+        "stream": true
+      }
+    ]
+  },
+  "smart.1960s_garage_laundry_day_fresh_start_1": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/1960s_garage_laundry_day_fresh_start_1",
+        "stream": true
+      }
+    ]
+  },
+  "smart.1960s_garage_laundry_day_fresh_start_2": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/1960s_garage_laundry_day_fresh_start_2",
+        "stream": true
+      }
+    ]
+  },
+  "smart.1970s_disco_spin_cycle_1": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/1970s_disco_spin_cycle_1",
+        "stream": true
+      }
+    ]
+  },
+  "smart.1970s_disco_spin_cycle_2": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/1970s_disco_spin_cycle_2",
+        "stream": true
+      }
+    ]
+  },
+  "smart.1980s_arena_rock_king_of_the_spin_cycle_1": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/1980s_arena_rock_king_of_the_spin_cycle_1",
+        "stream": true
+      }
+    ]
+  },
+  "smart.1980s_arena_rock_king_of_the_spin_cycle_2": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/1980s_arena_rock_king_of_the_spin_cycle_2",
+        "stream": true
+      }
+    ]
+  },
+  "smart.1980s_synthpop_spin_cycle_1": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/1980s_synthpop_spin_cycle_1",
+        "stream": true
+      }
+    ]
+  },
+  "smart.1980s_synthpop_spin_cycle_2": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/1980s_synthpop_spin_cycle_2",
+        "stream": true
+      }
+    ]
+  },
+  "smart.1990s_country_king_of_the_laundry_1": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/1990s_country_king_of_the_laundry_1",
+        "stream": true
+      }
+    ]
+  },
+  "smart.1990s_country_king_of_the_laundry_2": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/1990s_country_king_of_the_laundry_2",
+        "stream": true
+      }
+    ]
+  },
+  "smart.1990s_gfunk_spin_cycle_1": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/1990s_gfunk_spin_cycle_1",
+        "stream": true
+      }
+    ]
+  },
+  "smart.1990s_gfunk_spin_cycle_2": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/1990s_gfunk_spin_cycle_2",
+        "stream": true
+      }
+    ]
+  },
+  "smart.1990s_grunge_proud_of_this_stain_1": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/1990s_grunge_proud_of_this_stain_1",
+        "stream": true
+      }
+    ]
+  },
+  "smart.1990s_grunge_proud_of_this_stain_2": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/1990s_grunge_proud_of_this_stain_2",
+        "stream": true
+      }
+    ]
+  },
+  "smart.2000s_hiphop_boss_of_the_hamper_1": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/2000s_hiphop_boss_of_the_hamper_1",
+        "stream": true
+      }
+    ]
+  },
+  "smart.2000s_hiphop_boss_of_the_hamper_2": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/2000s_hiphop_boss_of_the_hamper_2",
+        "stream": true
+      }
+    ]
+  },
+  "smart.2000s_poppunk_more_or_less_1": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/2000s_poppunk_more_or_less_1",
+        "stream": true
+      }
+    ]
+  },
+  "smart.2000s_poppunk_more_or_less_2": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/2000s_poppunk_more_or_less_2",
+        "stream": true
+      }
+    ]
+  },
+  "smart.2010s_electropop_laundry_legendary_1": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/2010s_electropop_laundry_legendary_1",
+        "stream": true
+      }
+    ]
+  },
+  "smart.2010s_electropop_laundry_legendary_2": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/2010s_electropop_laundry_legendary_2",
+        "stream": true
+      }
+    ]
+  },
+  "smart.2010s_indie_folk_mountains_out_of_tees_1": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/2010s_indie_folk_mountains_out_of_tees_1",
+        "stream": true
+      }
+    ]
+  },
+  "smart.2010s_indie_folk_mountains_out_of_tees_2": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/2010s_indie_folk_mountains_out_of_tees_2",
+        "stream": true
+      }
+    ]
+  },
+  "smart.2020s_nudisco_spin_cycle_1": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/2020s_nudisco_spin_cycle_1",
+        "stream": true
+      }
+    ]
+  },
+  "smart.2020s_nudisco_spin_cycle_2": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/2020s_nudisco_spin_cycle_2",
+        "stream": true
+      }
+    ]
+  },
+  "smart.2020s_trap_laundry_day_i_run_the_show_1": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/2020s_trap_laundry_day_i_run_the_show_1",
+        "stream": true
+      }
+    ]
+  },
+  "smart.2020s_trap_laundry_day_i_run_the_show_2": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/2020s_trap_laundry_day_i_run_the_show_2",
+        "stream": true
+      }
+    ]
+  },
+  "smart.ad_1940s_pinecone_scrub_1": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/ad_1940s_pinecone_scrub_1",
+        "stream": true
+      }
+    ]
+  },
+  "smart.ad_1940s_pinecone_scrub_2": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/ad_1940s_pinecone_scrub_2",
+        "stream": true
+      }
+    ]
+  },
+  "smart.ad_1950s_sudsy_sams_1": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/ad_1950s_sudsy_sams_1",
+        "stream": true
+      }
+    ]
+  },
+  "smart.ad_1950s_sudsy_sams_2": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/ad_1950s_sudsy_sams_2",
+        "stream": true
+      }
+    ]
+  },
+  "smart.ad_1980s_clean_out_the_lint_trap_1": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/ad_1980s_clean_out_the_lint_trap_1",
+        "stream": true
+      }
+    ]
+  },
+  "smart.ad_1980s_clean_out_the_lint_trap_2": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/ad_1980s_clean_out_the_lint_trap_2",
+        "stream": true
+      }
+    ]
+  },
+  "smart.ad_1980s_spin_city_suds_1": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/ad_1980s_spin_city_suds_1",
+        "stream": true
+      }
+    ]
+  },
+  "smart.ad_1980s_spin_city_suds_2": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/ad_1980s_spin_city_suds_2",
+        "stream": true
+      }
+    ]
+  },
+  "smart.ad_1990s_spin_city_laundry_1": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/ad_1990s_spin_city_laundry_1",
+        "stream": true
+      }
+    ]
+  },
+  "smart.ad_1990s_spin_city_laundry_2": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/ad_1990s_spin_city_laundry_2",
+        "stream": true
+      }
+    ]
+  },
+  "smart.ad_indie_wash_and_go_1": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/ad_indie_wash_and_go_1",
+        "stream": true
+      }
+    ]
+  },
+  "smart.ad_indie_wash_and_go_2": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/ad_indie_wash_and_go_2",
+        "stream": true
+      }
+    ]
+  },
+  "smart.classical_opera_laundry_ridiculous_affair_1": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/classical_opera_laundry_ridiculous_affair_1",
+        "stream": true
+      }
+    ]
+  },
+  "smart.classical_opera_laundry_ridiculous_affair_2": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/classical_opera_laundry_ridiculous_affair_2",
+        "stream": true
+      }
+    ]
+  },
+  "smart.id_1970s_disco_shu1011_1": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/id_1970s_disco_shu1011_1",
+        "stream": true
+      }
+    ]
+  },
+  "smart.id_1970s_disco_shu1011_2": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/id_1970s_disco_shu1011_2",
+        "stream": true
+      }
+    ]
+  },
+  "smart.id_1980s_synthpop_shu1011_1": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/id_1980s_synthpop_shu1011_1",
+        "stream": true
+      }
+    ]
+  },
+  "smart.id_1980s_synthpop_shu1011_2": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/id_1980s_synthpop_shu1011_2",
+        "stream": true
+      }
+    ]
+  },
+  "smart.id_1990s_altrock_shu1011_1": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/id_1990s_altrock_shu1011_1",
+        "stream": true
+      }
+    ]
+  },
+  "smart.id_1990s_altrock_shu1011_2": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/id_1990s_altrock_shu1011_2",
+        "stream": true
+      }
+    ]
+  },
+  "smart.id_1990s_country_shu1011_1": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/id_1990s_country_shu1011_1",
+        "stream": true
+      }
+    ]
+  },
+  "smart.id_1990s_country_shu1011_2": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/id_1990s_country_shu1011_2",
+        "stream": true
+      }
+    ]
+  },
+  "smart.smooth_jazz_spin_cycle_sweet_surrender_1": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/smooth_jazz_spin_cycle_sweet_surrender_1",
+        "stream": true
+      }
+    ]
+  },
+  "smart.smooth_jazz_spin_cycle_sweet_surrender_2": {
+    "sounds": [
+      {
+        "name": "laundryroom:smart_speaker/smooth_jazz_spin_cycle_sweet_surrender_2",
+        "stream": true
+      }
+    ]
+  }
+}

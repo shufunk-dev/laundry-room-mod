@@ -1,0 +1,82 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "laundryroom:block/folding_pad",
+    "m": "laundryroom:block/folding_metal",
+    "p": "laundryroom:block/folding_pad"
+  },
+  "elements": [
+    {
+      "from": [3.0, 6.3, 3.0],
+      "to": [13.0, 7.5, 11.8],
+      "faces": {
+        "north": {"texture": "#p"},
+        "south": {"texture": "#p"},
+        "east":  {"texture": "#p"},
+        "west":  {"texture": "#p"},
+        "up":    {"texture": "#p"},
+        "down":  {"texture": "#p"}
+      }
+    },
+    {
+      "from": [4.2, 10.5, 11.9],
+      "to": [11.8, 14.8, 12.9],
+      "faces": {
+        "north": {"texture": "#p"},
+        "south": {"texture": "#p"},
+        "east":  {"texture": "#p"},
+        "west":  {"texture": "#p"},
+        "up":    {"texture": "#p"},
+        "down":  {"texture": "#p"}
+      }
+    },
+    {
+      "from": [3.0, 0.0, 3.0],
+      "to": [4.2, 6.3, 4.2],
+      "faces": {
+        "north": {"texture": "#m"},
+        "south": {"texture": "#m"},
+        "east":  {"texture": "#m"},
+        "west":  {"texture": "#m"},
+        "up":    {"texture": "#m"},
+        "down":  {"texture": "#m"}
+      }
+    },
+    {
+      "from": [11.8, 0.0, 3.0],
+      "to": [13.0, 6.3, 4.2],
+      "faces": {
+        "north": {"texture": "#m"},
+        "south": {"texture": "#m"},
+        "east":  {"texture": "#m"},
+        "west":  {"texture": "#m"},
+        "up":    {"texture": "#m"},
+        "down":  {"texture": "#m"}
+      }
+    },
+    {
+      "from": [3.0, 0.0, 11.8],
+      "to": [4.2, 15.0, 13.0],
+      "faces": {
+        "north": {"texture": "#m"},
+        "south": {"texture": "#m"},
+        "east":  {"texture": "#m"},
+        "west":  {"texture": "#m"},
+        "up":    {"texture": "#m"},
+        "down":  {"texture": "#m"}
+      }
+    },
+    {
+      "from": [11.8, 0.0, 11.8],
+      "to": [13.0, 15.0, 13.0],
+      "faces": {
+        "north": {"texture": "#m"},
+        "south": {"texture": "#m"},
+        "east":  {"texture": "#m"},
+        "west":  {"texture": "#m"},
+        "up":    {"texture": "#m"},
+        "down":  {"texture": "#m"}
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=north,powered=false": { "model": "laundryroom:block/retro_tv" },
+    "facing=east,powered=false":  { "model": "laundryroom:block/retro_tv", "y": 90 },
+    "facing=south,powered=false": { "model": "laundryroom:block/retro_tv", "y": 180 },
+    "facing=west,powered=false":  { "model": "laundryroom:block/retro_tv", "y": 270 },
+    "facing=north,powered=true":  { "model": "laundryroom:block/retro_tv_on" },
+    "facing=east,powered=true":   { "model": "laundryroom:block/retro_tv_on", "y": 90 },
+    "facing=south,powered=true":  { "model": "laundryroom:block/retro_tv_on", "y": 180 },
+    "facing=west,powered=true":   { "model": "laundryroom:block/retro_tv_on", "y": 270 }
+  }
+}

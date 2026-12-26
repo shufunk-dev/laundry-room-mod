@@ -1,0 +1,57 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "laundryroom:block/radio_front",
+    "front": "laundryroom:block/radio_front",
+    "side": "laundryroom:block/radio_side",
+    "m": "laundryroom:block/folding_metal"
+  },
+  "elements": [
+    {
+      "from": [2, 0, 4],
+      "to": [14, 8, 12],
+      "faces": {
+        "north": {"uv": [2, 4, 14, 12], "texture": "#front"},
+        "south": {"uv": [2, 4, 14, 12], "texture": "#side"},
+        "east":  {"uv": [4, 4, 12, 12], "texture": "#side"},
+        "west":  {"uv": [4, 4, 12, 12], "texture": "#side"},
+        "up":    {"uv": [2, 4, 14, 12], "texture": "#side"},
+        "down":  {"uv": [2, 4, 14, 12], "texture": "#side", "cullface": "down"}
+      }
+    },
+    {
+      "from": [5, 8, 7.5],
+      "to": [6, 9.5, 8.5],
+      "faces": {
+        "north": {"texture": "#m"}, "south": {"texture": "#m"},
+        "east": {"texture": "#m"}, "west": {"texture": "#m"}
+      }
+    },
+    {
+      "from": [10, 8, 7.5],
+      "to": [11, 9.5, 8.5],
+      "faces": {
+        "north": {"texture": "#m"}, "south": {"texture": "#m"},
+        "east": {"texture": "#m"}, "west": {"texture": "#m"}
+      }
+    },
+    {
+      "from": [5, 9.5, 7.5],
+      "to": [11, 10.5, 8.5],
+      "faces": {
+        "north": {"texture": "#m"}, "south": {"texture": "#m"},
+        "east": {"texture": "#m"}, "west": {"texture": "#m"},
+        "up": {"texture": "#m"}, "down": {"texture": "#m"}
+      }
+    },
+    {
+      "from": [12.5, 8, 10.5],
+      "to": [13.2, 14, 11.2],
+      "faces": {
+        "north": {"texture": "#m"}, "south": {"texture": "#m"},
+        "east": {"texture": "#m"}, "west": {"texture": "#m"},
+        "up": {"texture": "#m"}
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "laundryroom:block/large_table_top",
+    "m": "laundryroom:block/folding_metal",
+    "t": "laundryroom:block/large_table_top"
+  },
+  "elements": [
+    {
+      "from": [0.0, 10.0, 3.0],
+      "to": [16.0, 11.2, 13.0],
+      "faces": {
+        "north": {"texture": "#t"}, "south": {"texture": "#t"},
+        "east": {"texture": "#t"}, "west": {"texture": "#t"},
+        "up": {"texture": "#t"}, "down": {"texture": "#t"}
+      }
+    },
+    {
+      "from": [1.0, 2.0, 4.0],
+      "to": [2.0, 10.0, 5.0],
+      "faces": {
+        "north": {"texture": "#m"}, "south": {"texture": "#m"},
+        "east": {"texture": "#m"}, "west": {"texture": "#m"},
+        "down": {"texture": "#m"}
+      }
+    },
+    {
+      "from": [1.0, 2.0, 11.0],
+      "to": [2.0, 10.0, 12.0],
+      "faces": {
+        "north": {"texture": "#m"}, "south": {"texture": "#m"},
+        "east": {"texture": "#m"}, "west": {"texture": "#m"},
+        "down": {"texture": "#m"}
+      }
+    },
+    {
+      "from": [14.0, 2.0, 4.0],
+      "to": [15.0, 10.0, 5.0],
+      "faces": {
+        "north": {"texture": "#m"}, "south": {"texture": "#m"},
+        "east": {"texture": "#m"}, "west": {"texture": "#m"},
+        "down": {"texture": "#m"}
+      }
+    },
+    {
+      "from": [14.0, 2.0, 11.0],
+      "to": [15.0, 10.0, 12.0],
+      "faces": {
+        "north": {"texture": "#m"}, "south": {"texture": "#m"},
+        "east": {"texture": "#m"}, "west": {"texture": "#m"},
+        "down": {"texture": "#m"}
+      }
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 package com.laundryroom.registry;
 
 import com.laundryroom.LaundryRoomMod;
+import com.laundryroom.menu.FoldingTableMenu;
 import com.laundryroom.menu.LaundryCartMenu;
 import com.laundryroom.menu.VendingMachineMenu;
 import com.laundryroom.menu.WasherMachineMenu;
@@ -26,6 +27,18 @@ public class ModMenuTypes {
 		BuiltInRegistries.MENU,
 		LaundryRoomMod.id("laundry_cart"),
 		new MenuType<>(LaundryCartMenu::new, FeatureFlags.VANILLA_SET)
+	);
+
+	public static final MenuType<FoldingTableMenu> SMALL_FOLDING_TABLE = Registry.register(
+		BuiltInRegistries.MENU,
+		LaundryRoomMod.id("small_folding_table"),
+		new MenuType<>(FoldingTableMenu::createSmall, FeatureFlags.VANILLA_SET)
+	);
+
+	public static final MenuType<FoldingTableMenu> LARGE_FOLDING_TABLE = Registry.register(
+		BuiltInRegistries.MENU,
+		LaundryRoomMod.id("large_folding_table"),
+		new MenuType<>(FoldingTableMenu::createLarge, FeatureFlags.VANILLA_SET)
 	);
 
 	public static void register() {

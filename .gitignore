@@ -32,6 +32,10 @@ bin/
 
 run/
 
+# local raw audio
+
+rawsongs/
+
 # java
 
 hs_err_*.log
